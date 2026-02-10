@@ -1,0 +1,22 @@
+{
+  "name": "mini-day-detector",
+  "version": "1.0.0",
+  "description": "A mini application to detect the day of the week for a given date.",
+  "main": "src/js/main.js",
+  "scripts": {
+    "start": "live-server src",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "day",
+    "detector",
+    "date",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
